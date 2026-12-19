@@ -55,7 +55,7 @@ a:hover{text-decoration-style:wavy}
 
 /* hero */
 .hero{padding-block:clamp(2.2rem,6vh,4.5rem) clamp(3.5rem,9vh,6.5rem)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
 h1{font-family:var(--text);font-weight:650;font-size:clamp(2.5rem,4.8vw,3.9rem);line-height:1.06;letter-spacing:-.022em;margin:0 0 1.4rem}
 @keyframes textboil{0%{font-variation-settings:'INFM' 40,'BNCE' 22}33.3%{font-variation-settings:'INFM' 46,'BNCE' -16}66.6%{font-variation-settings:'INFM' 36,'BNCE' 34}}
 .lede{font-size:clamp(1.15rem,1.6vw,1.3rem);line-height:1.55;margin:0 0 1rem;max-width:30rem}
@@ -69,7 +69,7 @@ h1{font-family:var(--text);font-weight:650;font-size:clamp(2.5rem,4.8vw,3.9rem);
 .btn svg{width:18px;height:18px}
 
 /* the animation sheet */
-.sheet-wrap{position:relative;max-width:620px;justify-self:center;width:100%}
+.sheet-wrap{position:relative;max-width:460px;justify-self:center;width:100%}
 .sheet-wrap::before{content:'';position:absolute;inset:0;background:var(--sheet);transform:translate(12px,10px) rotate(2.2deg);box-shadow:0 1px 2px rgba(42,40,51,.08),0 10px 24px -14px rgba(42,40,51,.35)}
 .sheet{position:relative;container-type:inline-size;background:var(--sheet);transform:rotate(-1deg);box-shadow:0 1px 2px rgba(42,40,51,.1),0 18px 34px -18px rgba(42,40,51,.45)}
 .sheet .scene-svg{display:block;width:100%;height:auto}
@@ -136,7 +136,7 @@ h2{font-family:var(--text);font-weight:650;letter-spacing:-.02em!important;font-
 .photo .frame::before{top:-9px;left:-14px;transform:rotate(-32deg)}
 .photo .frame::after{bottom:-6px;right:-16px;transform:rotate(-28deg)}
 .photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%}
-.peek{position:absolute;right:18px;bottom:calc(100% - 4px);width:96px;z-index:0}
+.peek{position:absolute;right:18px;bottom:calc(100% - 4px);width:72px;z-index:0}
 .peek-svg{display:block;width:100%;height:auto;overflow:hidden}
 .about-text p{margin:0 0 1.1rem}
 .about-text p:first-of-type{font-size:1.2rem}
@@ -155,25 +155,32 @@ h2{font-family:var(--text);font-weight:650;letter-spacing:-.02em!important;font-
 .news-list .twitter-tweet-rendered{margin:.9rem 0 .2rem!important}
 @media (max-width:620px){.news-list li{grid-template-columns:1fr;gap:.2rem}}
 
+/* awards */
+.awards-list{list-style:none;margin:0;padding:0;max-width:44rem;border-top:1.5px solid rgba(42,40,51,.14)}
+.awards-list li{position:relative;padding:.9rem 0 .9rem 1.5rem;font-size:1.05rem;line-height:1.5;border-bottom:1.5px dashed rgba(42,40,51,.16)}
+.awards-list li::before{content:'';position:absolute;left:0;top:1.2rem;width:.55em;height:.55em;border:2px solid var(--ink);border-radius:50%;background:var(--lav)}
+.awards-list b{font-weight:640}
+.mini-trophy{display:inline-flex;vertical-align:-.2em;margin:0 .05em}
+.mini-trophy svg{display:block}
+
 /* research */
 .topics{display:grid;gap:clamp(3rem,6vw,4.5rem)}
-.topic{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(1.5rem,4.5vw,4rem);align-items:center;scroll-margin-top:80px}
+.topic{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(1.5rem,4.5vw,4rem);align-items:center;scroll-margin-top:80px}
 .topic h3{font-family:var(--text);font-weight:700;font-size:clamp(1.45rem,2.5vw,1.85rem);line-height:1.15;margin:0 0 .7rem;font-variation-settings:'INFM' 50,'BNCE' 0}
 .topic p{margin:0 0 .9rem;max-width:31rem}
 .topic .see{font-size:.98rem;color:var(--ink-2)}
-.scene{position:relative}
+.scene{position:relative;max-width:320px;justify-self:center;width:100%}
 .scene .scene-svg{display:block;width:100%;height:auto;overflow:visible}
 
 /* papers */
 .year-group{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr);gap:clamp(1rem,3vw,2.5rem);padding-block:1.6rem;border-top:1.5px solid rgba(42,40,51,.14)}
 .year{font-family:var(--text);font-weight:760;font-size:1.9rem;line-height:1.1;margin:0;position:sticky;top:84px;align-self:start;font-variation-settings:'INFM' 60,'BNCE' 0}
 .year.small{font-size:1.55rem}
-.paper{display:grid;grid-template-columns:minmax(0,10.5rem) minmax(0,1fr);gap:clamp(1rem,2.6vw,1.8rem);padding-block:1.3rem;scroll-margin-top:90px}
+.paper{display:grid;grid-template-columns:minmax(0,7rem) minmax(0,1fr);gap:clamp(1rem,2.6vw,1.8rem);padding-block:1.3rem;scroll-margin-top:90px}
 .paper+.paper{border-top:1.5px dashed rgba(42,40,51,.16)}
-.thumb{display:block;width:100%;aspect-ratio:4/3;padding:6px;margin:6px 0 0;border:0;background:#fff;cursor:zoom-in;position:relative;transform:rotate(var(--r,-1.2deg));
+.thumb{display:block;width:100%;aspect-ratio:4/3;padding:4px;margin:6px 0 0;border:0;background:#fff;cursor:zoom-in;position:relative;transform:rotate(var(--r,-1.2deg));
   box-shadow:0 1px 2px rgba(42,40,51,.12),0 8px 16px -10px rgba(42,40,51,.4);transition:transform .2s steps(3)}
 .thumb:hover{transform:rotate(0deg) scale(1.04)}
-.thumb::before{content:'';position:absolute;top:-8px;left:50%;width:46px;height:15px;background:var(--tape);transform:translateX(-50%) rotate(-4deg)}
 .thumb img{display:block;width:100%;height:100%;object-fit:contain}
 .venue{font-family:var(--text);font-size:1rem;color:var(--ink-2);margin:0 0 .3rem;font-variation-settings:'INFM' 70,'BNCE' 0}
 .paper h3{font-family:var(--text);font-weight:640;font-size:1.17rem;line-height:1.35;margin:0 0 .45rem;text-wrap:pretty}
@@ -208,7 +215,7 @@ h2{font-family:var(--text);font-weight:650;letter-spacing:-.02em!important;font-
 
 
 /* hero caption under the sheet */
-.hero-art{justify-self:center;width:100%;max-width:620px}
+.hero-art{justify-self:center;width:100%;max-width:460px}
 .hero-art .sheet-wrap{max-width:none}
 .poke-cap{--cd:2.9s;display:flex;flex-direction:column;align-items:center;gap:.55rem;margin-top:2.1rem;min-height:5.6rem;text-align:center}
 .cap-topic{font-size:.82rem;font-weight:650;letter-spacing:.16em;text-transform:uppercase;color:var(--plum);animation:capin .45s ease-out var(--cd) both}
@@ -386,11 +393,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 /* responsive */
 @media (max-width:900px){
   .hero .wrap{grid-template-columns:1fr}
-  .sheet-wrap{max-width:560px}
+  .sheet-wrap{max-width:400px}
   .topic{grid-template-columns:1fr}
-  .topic .scene{max-width:520px}
+  .topic .scene{max-width:360px}
   .contact .wrap{grid-template-columns:1fr}
-  .contact .scene{max-width:300px}
+  .contact .scene{max-width:220px}
 }
 @media (max-width:760px){
   .about-grid{grid-template-columns:1fr}
@@ -398,7 +405,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   .year-group{grid-template-columns:1fr;gap:.2rem}
   .year{position:static}
   .paper{grid-template-columns:1fr}
-  .thumb{max-width:17rem}
+  .thumb{max-width:11rem}
 }
 @media (max-width:620px){
   .brand span{display:none}
@@ -425,7 +432,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   <div class="wrap">
     <a class="brand" href="#main"><img src="images/bot-logo.png" alt="" width="30" height="30"><span>Pardis Sadat Zahraei</span></a>
     <nav aria-label="Sections">
-      <a href="#about">About</a><a href="#news">News</a><a href="#research">Research</a><a href="#papers">Publications</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#news">News</a><a href="#awards">Awards</a><a href="#research">Research</a><a href="#papers">Publications</a><a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -470,7 +477,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
       <h2>About</h2>
       <p>I study language models as model organisms: I train them, evaluate them, and study the behaviors that emerge, where they break, and how that happened.</p>
       <p>In summer 2026, I was a Student Researcher on the Open Ecosystem team at the Allen Institute for AI (Ai2), where I worked with Maarten Sap on FairStress, a study of asymmetric unfairness in LLM decision-making.</p>
-      <p>Before UIUC, I received my B.Sc. in Computer Engineering from Sharif University of Technology. I review for NeurIPS (Top Reviewer, 2026<span class="medal toon" aria-hidden="true"><svg viewBox="0 0 24 30" fill="none" stroke="#2A2833" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><g class="medal-swing"><path d="M7 1.5 L10.5 12 M17 1.5 L13.5 12" stroke="none"/><path d="M6 1.5 H11 L13.6 11.6 L9.6 12.6 Z" fill="#C9B6F0"/><path d="M18 1.5 H13 L10.4 11.6 L14.4 12.6 Z" fill="#E2B0DC"/><circle cx="12" cy="19.5" r="7.6" fill="#F6D36B"/><circle cx="12" cy="19.5" r="4.6" stroke-width="1.2" stroke="#B8862B"/><path d="M12 16.6 L12.9 18.6 L15 18.8 L13.4 20.2 L13.9 22.3 L12 21.2 L10.1 22.3 L10.6 20.2 L9 18.8 L11.1 18.6 Z" fill="#fff" stroke-width="1"/><path class="glint" d="M7.6 15.6 L9.4 13.8" stroke="#fff" stroke-width="2.2"/></g></svg></span>), ICLR, COLM, and ACL Rolling Review venues.</p>
+      <p>Before UIUC, I received my B.Sc. in Computer Engineering from Sharif University of Technology. I review for NeurIPS, ICLR, COLM, and ACL Rolling Review.</p>
       <p>My work is also on <a href="https://scholar.google.com/citations?user=L_9-zNYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>, <a href="https://github.com/pardissz" target="_blank" rel="noopener">GitHub</a>, <a href="https://huggingface.co/PardisSzah" target="_blank" rel="noopener">Hugging Face</a>, <a href="https://linkedin.com/in/pardis-zahraei" target="_blank" rel="noopener">LinkedIn</a> and <a href="https://x.com/PardisZahraei" target="_blank" rel="noopener">X</a>.</p>
     </div>
   </div>
@@ -480,16 +487,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   <div class="wrap">
     <h2>News</h2>
     <ol class="news-list">
-      <li><time datetime="2026-10-26">Oct 2026</time><div><p>Giving a talk at the <b>University of Michigan NLP Reading Group</b> on my research.</p></div></li>
-      <li><time datetime="2026-10">Oct 2026</time><div><p>Teaching a class in UIUC's <b>Advanced NLP</b> graduate course on <b>LLM judges</b>.</p></div></li>
-      <li><time datetime="2026-10">Oct 2026</time><div><p>I will not be at <b>EMNLP 2026</b> in Budapest in person, but <a href="#alignment-veto">The Alignment Veto</a> will be presented as an <span class="oral toon"><svg class="mic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2A2833" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><g class="mic-body"><rect x="8.6" y="2.6" width="6.8" height="11" rx="3.4" fill="#E2B0DC"/><path d="M8.8 6.6 H11 M8.8 9.4 H11" stroke-width="1.4"/><path d="M5.6 11.2 C 5.6 18, 18.4 18, 18.4 11.2"/><path d="M12 17.4 V21"/><path d="M8.6 21.4 H15.4"/></g><path class="wave w1" d="M20.6 5.6 C 22.2 7.8, 22.2 10.4, 20.6 12.6" stroke="#D9434E"/><path class="wave w2" d="M3.4 5.6 C 1.8 7.8, 1.8 10.4, 3.4 12.6" stroke="#D9434E"/></svg>Oral</span> in the main conference. Please check it out!</p></div></li>
-      <li><time datetime="2026-10-20">Oct 2026</time><div><p>Excited that our paper from my Ai2 internship, <a href="#fairstress">Asymmetrically Unfair Decision Making and Reasoning in LLMs</a>, is now out!</p>
-        <blockquote class="twitter-tweet" data-dnt="true"><p class="tw-fallback"><span class="hand">@allen_ai</span> announced the paper on X.</p><a href="https://x.com/allen_ai/status/2112587238961803746" target="_blank" rel="noopener">Read the post on X &rarr;</a></blockquote></div></li>
-      <li><time datetime="2026-10">Oct 2026</time><div><p>At <b>COLM 2026</b> in San Francisco (Oct 6&ndash;9), presenting <a href="#emergent-unfaithfulness">Emergent Unfaithfulness</a>. Come say hi!</p></div></li>
-      <li><time datetime="2026-07">Jul 2026</time><div><p>Excited to join the <b>Allen Institute for AI (Ai2)</b> as a Student Researcher on the Open Ecosystem team, working with Maarten Sap.</p></div></li>
-      <li><time datetime="2026-07">Jul 2026</time><div><p>At <b>ACL 2026</b> in San Diego. <a href="#emergent-unfaithfulness">Emergent Unfaithfulness</a> received an <span class="hl">Outstanding Paper Award</span> at the KnowFM workshop, and <a href="#prior-beliefs">Prior Beliefs Prejudice LLM-as-Judge</a> appears in Findings. Come say hi!</p></div></li>
-      <li><time datetime="2025-08">Aug 2025</time><div><p>Excited to start my Ph.D. in Computer Science at UIUC, advised by Gökhan Tür and Dilek Hakkani&#8209;Tür.</p></div></li>
+      <li><time datetime="2026-12">Dec 2026</time><div><p><a href="#fairstress">Asymmetrically Unfair Decision Making and Reasoning in LLMs</a> was accepted to <b>ICLR 2027</b>.</p></div></li>
+      <li><time datetime="2026-10">Oct 2026</time><div><p>Presented <a href="#emergent-unfaithfulness">Emergent Unfaithfulness</a> at <b>COLM 2026</b> in San Francisco; <a href="#alignment-veto">The Alignment Veto</a> was an <span class="oral toon"><svg class="mic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2A2833" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><g class="mic-body"><rect x="8.6" y="2.6" width="6.8" height="11" rx="3.4" fill="#E2B0DC"/><path d="M8.8 6.6 H11 M8.8 9.4 H11" stroke-width="1.4"/><path d="M5.6 11.2 C 5.6 18, 18.4 18, 18.4 11.2"/><path d="M12 17.4 V21"/><path d="M8.6 21.4 H15.4"/></g><path class="wave w1" d="M20.6 5.6 C 22.2 7.8, 22.2 10.4, 20.6 12.6" stroke="#D9434E"/><path class="wave w2" d="M3.4 5.6 C 1.8 7.8, 1.8 10.4, 3.4 12.6" stroke="#D9434E"/></svg>Oral</span> at <b>EMNLP 2026</b> in Budapest.</p></div></li>
+      <li><time datetime="2026-10-20">Oct 2026</time><div><p>Our paper from my Ai2 internship, <a href="#fairstress">Asymmetrically Unfair Decision Making and Reasoning in LLMs</a>, is out &mdash; <a href="https://x.com/allen_ai/status/2112587238961803746" target="_blank" rel="noopener">announced by @allen_ai</a>.</p></div></li>
+      <li><time datetime="2026-10">Oct 2026</time><div><p>Guest talks this fall: <b>UMich NLP Reading Group</b>, and a guest lecture on LLM-as-judge for UIUC's <b>Advanced NLP</b> course.</p></div></li>
+      <li><time datetime="2026-07">Jul 2026</time><div><p>Joined the <b>Allen Institute for AI (Ai2)</b> as a Student Researcher with Maarten Sap. At <b>ACL 2026</b>, <a href="#emergent-unfaithfulness">Emergent Unfaithfulness</a> received an <span class="hl">Outstanding Paper Award</span> at KnowFM, and <a href="#prior-beliefs">Prior Beliefs Prejudice LLM-as-Judge</a> appeared in Findings.</p></div></li>
+      <li><time datetime="2025-08">Aug 2025</time><div><p>Started my Ph.D. in Computer Science at UIUC, advised by Gökhan Tür and Dilek Hakkani&#8209;Tür.</p></div></li>
     </ol>
+  </div>
+</section>
+
+<section class="section awards" id="awards">
+  <div class="wrap">
+    <h2>Awards</h2>
+    <ul class="awards-list">
+      <li><span class="mini-trophy b-award"><svg class="trophy" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2A2833" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5 H17 V8.5 C 17 12, 14.8 14, 12 14 C 9.2 14, 7 12, 7 8.5 Z" fill="#F6D36B"/><path d="M7 5.5 H4.2 C 4.2 8.6, 5.6 10, 7.4 10.2 M17 5.5 H19.8 C 19.8 8.6, 18.4 10, 16.6 10.2"/><path d="M12 14 V17.6"/><path d="M8.4 20.6 H15.6 L14.8 17.6 H9.2 Z" fill="#E2B0DC"/></svg></span> <b>Outstanding Paper Award</b>, KnowFM Workshop &middot; ACL 2026 &mdash; <a href="#emergent-unfaithfulness">Emergent Unfaithfulness</a></li>
+      <li><b>Award Nominee</b> &amp; <span class="oral toon"><svg class="mic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2A2833" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><g class="mic-body"><rect x="8.6" y="2.6" width="6.8" height="11" rx="3.4" fill="#E2B0DC"/><path d="M8.8 6.6 H11 M8.8 9.4 H11" stroke-width="1.4"/><path d="M5.6 11.2 C 5.6 18, 18.4 18, 18.4 11.2"/><path d="M12 17.4 V21"/><path d="M8.6 21.4 H15.4"/></g><path class="wave w1" d="M20.6 5.6 C 22.2 7.8, 22.2 10.4, 20.6 12.6" stroke="#D9434E"/><path class="wave w2" d="M3.4 5.6 C 1.8 7.8, 1.8 10.4, 3.4 12.6" stroke="#D9434E"/></svg>Oral</span> (2.8% of submissions), EMNLP 2026 &mdash; <a href="#alignment-veto">The Alignment Veto</a></li>
+      <li><span class="mini-trophy b-award"><svg class="trophy" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2A2833" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5 H17 V8.5 C 17 12, 14.8 14, 12 14 C 9.2 14, 7 12, 7 8.5 Z" fill="#F6D36B"/><path d="M7 5.5 H4.2 C 4.2 8.6, 5.6 10, 7.4 10.2 M17 5.5 H19.8 C 19.8 8.6, 18.4 10, 16.6 10.2"/><path d="M12 14 V17.6"/><path d="M8.4 20.6 H15.6 L14.8 17.6 H9.2 Z" fill="#E2B0DC"/></svg></span> <b>Best Paper Award</b>, &ldquo;Who Verifies the Agents?&rdquo; Workshop &middot; NeurIPS 2026 &mdash; <a href="#agentabstain">AgentAbstain</a></li>
+      <li><span class="oral toon"><svg class="mic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2A2833" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><g class="mic-body"><rect x="8.6" y="2.6" width="6.8" height="11" rx="3.4" fill="#E2B0DC"/><path d="M8.8 6.6 H11 M8.8 9.4 H11" stroke-width="1.4"/><path d="M5.6 11.2 C 5.6 18, 18.4 18, 18.4 11.2"/><path d="M12 17.4 V21"/><path d="M8.6 21.4 H15.4"/></g><path class="wave w1" d="M20.6 5.6 C 22.2 7.8, 22.2 10.4, 20.6 12.6" stroke="#D9434E"/><path class="wave w2" d="M3.4 5.6 C 1.8 7.8, 1.8 10.4, 3.4 12.6" stroke="#D9434E"/></svg>Oral</span> (0.4% of submissions), NeurIPS 2026 E&amp;D Track &mdash; <a href="#agentabstain">AgentAbstain</a>; Oral, EACL 2024 &mdash; <a href="#wsc-plus">WSC+</a></li>
+      <li><b>Top Reviewer</b>, NeurIPS 2026 <span class="medal toon" aria-hidden="true"><svg viewBox="0 0 24 30" width="19" height="24" fill="none" stroke="#2A2833" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><g class="medal-swing"><path d="M7 1.5 L10.5 12 M17 1.5 L13.5 12" stroke="none"/><path d="M6 1.5 H11 L13.6 11.6 L9.6 12.6 Z" fill="#C9B6F0"/><path d="M18 1.5 H13 L10.4 11.6 L14.4 12.6 Z" fill="#E2B0DC"/><circle cx="12" cy="19.5" r="7.6" fill="#F6D36B"/><circle cx="12" cy="19.5" r="4.6" stroke-width="1.2" stroke="#B8862B"/><path d="M12 16.6 L12.9 18.6 L15 18.8 L13.4 20.2 L13.9 22.3 L12 21.2 L10.1 22.3 L10.6 20.2 L9 18.8 L11.1 18.6 Z" fill="#fff" stroke-width="1"/><path class="glint" d="M7.6 15.6 L9.4 13.8" stroke="#fff" stroke-width="2.2"/></g></svg></span></li>
+      <li><b>MATS</b>, Neel Nanda's stream &mdash; selected for the exploration phase (Stage 1), AI safety and interpretability</li>
+    </ul>
   </div>
 </section>
 
